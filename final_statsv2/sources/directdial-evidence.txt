@@ -1,0 +1,6 @@
+DirectDial public product page observed 2026-11-28
+https://www.directdial.com/us/item/nvidia-quantum-2-qm9700-ethernet-switch/920-9b210-00fn-0m0
+SKU 920-9B210-00FN-0M0
+Structured product-price excerpt:
+"price": "33025",
+        "priceCurrency": "USD"
